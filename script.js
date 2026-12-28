@@ -125,6 +125,8 @@ menuButton.addEventListener("click", () => {
 });
 navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => navLinks.classList.remove("open")));
 
+document.querySelector('[data-lang="es"]').click();
+
 document.querySelector(".booking-form").addEventListener("submit", event => {
   event.preventDefault();
   const button = event.currentTarget.querySelector("button");
