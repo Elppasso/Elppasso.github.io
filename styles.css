@@ -68,7 +68,7 @@ img { max-width:100%; display:block; }
 .section-heading { display:flex; justify-content:space-between; align-items:end; margin-bottom:44px; }
 .section-heading h2 { margin-bottom:0; }
 .section-heading > p { max-width:400px; color:var(--muted); line-height:1.7; font-size:14px; }
-.service-grid { display:grid; grid-template-columns:repeat(3,1fr); border-left:1px solid var(--line); border-top:1px solid var(--line); }
+.service-grid { display:grid; grid-template-columns:repeat(2,1fr); border-left:1px solid var(--line); border-top:1px solid var(--line); }
 .service-card { min-height:260px; position:relative; padding:35px; background:#f7f6f2; border-right:1px solid var(--line); border-bottom:1px solid var(--line); transition:.25s; }
 .service-card:hover,.service-card.featured { background:var(--ink); color:#fff; transform:translateY(-4px); }
 .service-number { position:absolute; right:25px; top:24px; color:#9da0a1; font-family:"Oswald"; font-size:12px; }
